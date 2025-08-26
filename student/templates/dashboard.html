@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Your Dashboard</h2>
+    
+    <h3>Attendance</h3>
+    <ul>
+        {% for subject, percentage in attendance.items %}
+            <li>{{ subject|capfirst }}: {{ percentage }}%</li>
+        {% endfor %}
+    </ul>
+    
+    <h3>Grades</h3>
+    <ul>
+        {% for subject, grade in grades.items %}
+            <li>{{ subject|capfirst }}: {{ grade }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
